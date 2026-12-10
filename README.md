@@ -1,6 +1,6 @@
 # paifay.github.io — Situs Skyfay
 
-Situs publik Skyfay: tips hemat kuota dan paket data murah AXIS/by.U dari Serang.
+Situs publik Skyfay: tips hemat kuota dan paket data murah AXIS/by.U.
 
 Isi situs (`index.html`):
 
